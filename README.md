@@ -144,7 +144,7 @@ python scripts/generate_dataset.py --episodes 500 --output-dir outputs/
 
 Both ablation scripts are crash-safe: results are saved to a per-seed JSON file after every seed completes. Re-running the script automatically skips already-completed seeds and resumes from where it left off.
 
-### Ablation 1 — Sample Efficiency
+### Ablation 1 : Sample Efficiency
 
 Evaluates each agent at episode checkpoints (100, 250, 500, 1000, 2000, 5000) to show how quickly each algorithm learns.
 
@@ -168,7 +168,7 @@ python scripts/ablation_sample_efficiency.py \
 - **Q-Learning** improves steadily from 0.00609 at episode 100 to 0.00664 at episode 5000. The Dyna planning steps provide early sample efficiency.
 - **Policy Gradient** shows the highest early variance (std = 0.00101 at episode 100, driven by a single seed reaching only 0.00392) before stabilising by episode 2000. REINFORCE's full Monte Carlo returns make it sensitive to unlucky early episodes.
 
-### Ablation 3 — Component Ablations
+### Ablation 2 : Component Ablations
 
 Isolates the contribution of each architectural feature by removing it:
 
