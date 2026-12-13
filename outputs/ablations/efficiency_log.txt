@@ -1,0 +1,71 @@
+
+── Seed 0 ──────────────────────────────────────────
+  Q-Learning (full)                    profit/step=+0.00672
+  Q-Learning (no Dyna replay)          profit/step=+0.00673
+  PG (full)                            profit/step=+0.00659
+  PG (no return norm)                  profit/step=+0.00599
+  DQN (full)                           profit/step=+0.00670
+  DQN (single net)                     profit/step=+0.00677
+  DQN (n_step=1)                       profit/step=+0.00562
+  └─ seed 0 saved to cache ✓
+
+── Seed 1 ──────────────────────────────────────────
+  Q-Learning (full)                    profit/step=+0.00657
+  Q-Learning (no Dyna replay)          profit/step=+0.00663
+  PG (full)                            profit/step=+0.00666
+  PG (no return norm)                  profit/step=+0.00659
+  DQN (full)                           profit/step=+0.00654
+  DQN (single net)                     profit/step=+0.00641
+  DQN (n_step=1)                       profit/step=+0.00591
+  └─ seed 1 saved to cache ✓
+
+── Seed 2 ──────────────────────────────────────────
+  Q-Learning (full)                    profit/step=+0.00656
+  Q-Learning (no Dyna replay)          profit/step=+0.00669
+  PG (full)                            profit/step=+0.00608
+  PG (no return norm)                  profit/step=+0.00597
+  DQN (full)                           profit/step=+0.00665
+  DQN (single net)                     profit/step=+0.00656
+  DQN (n_step=1)                       profit/step=+0.00608
+  └─ seed 2 saved to cache ✓
+
+── Seed 3 ──────────────────────────────────────────
+  Q-Learning (full)                    profit/step=+0.00652
+  Q-Learning (no Dyna replay)          profit/step=+0.00657
+  PG (full)                            profit/step=+0.00655
+  PG (no return norm)                  profit/step=+0.00553
+  DQN (full)                           profit/step=+0.00649
+  DQN (single net)                     profit/step=+0.00666
+  DQN (n_step=1)                       profit/step=+0.00577
+  └─ seed 3 saved to cache ✓
+
+── Seed 4 ──────────────────────────────────────────
+  Q-Learning (full)                    profit/step=+0.00651
+  Q-Learning (no Dyna replay)          profit/step=+0.00657
+  PG (full)                            profit/step=+0.00662
+  PG (no return norm)                  profit/step=+0.00630
+  DQN (full)                           profit/step=+0.00652
+  DQN (single net)                     profit/step=+0.00652
+  DQN (n_step=1)                       profit/step=+0.00589
+  └─ seed 4 saved to cache ✓
+
+Final results → outputs/ablations/ablation_components.json
+
+─────────────────────────────────────────────────────────────────
+Component Ablations — Mean Profit/step (± std) across seeds
+─────────────────────────────────────────────────────────────────
+
+  Q-Learning
+    Q-Learning (full)                    +0.00657 ± 0.0001
+    Q-Learning (no Dyna replay)          +0.00664 ± 0.0001  (Δ +0.00006)
+
+  Policy Gradient
+    PG (full)                            +0.00650 ± 0.0002
+    PG (no return norm)                  +0.00608 ± 0.0004  (Δ -0.00043)
+
+  DQN
+    DQN (full)                           +0.00658 ± 0.0001
+    DQN (single net)                     +0.00658 ± 0.0001  (Δ +0.00000)
+    DQN (n_step=1)                       +0.00585 ± 0.0002  (Δ -0.00073)
+─────────────────────────────────────────────────────────────────
+Plot   → outputs/ablations/ablation_components.png
